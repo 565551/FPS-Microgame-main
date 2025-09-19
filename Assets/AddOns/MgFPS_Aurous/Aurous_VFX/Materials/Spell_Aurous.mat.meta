@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a8f82f31952edf14abcff5387055d7ce
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196760
+  packageName: Aurous - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Aurous/Aurous_VFX/Materials/Spell_Aurous.mat
+  uploadId: 483155

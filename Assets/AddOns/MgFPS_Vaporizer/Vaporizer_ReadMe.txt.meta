@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8bb84c6b40990e946b1336d2bef2641c
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 180512
+  packageName: Vaporizer - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Vaporizer/Vaporizer_ReadMe.txt
+  uploadId: 483351

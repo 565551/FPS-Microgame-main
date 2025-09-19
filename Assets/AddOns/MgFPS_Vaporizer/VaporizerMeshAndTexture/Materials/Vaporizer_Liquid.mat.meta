@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cea937f6c2f463941a4aa5fc666254bd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 180512
+  packageName: Vaporizer - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Vaporizer/VaporizerMeshAndTexture/Materials/Vaporizer_Liquid.mat
+  uploadId: 483351

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0e63a311efeefbb4991b28176a94463f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196760
+  packageName: Aurous - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Aurous/Weapon_Aurous.prefab
+  uploadId: 483155

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4d1868953ab920e4b9010c3d5aeeb221
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 180512
+  packageName: Vaporizer - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Vaporizer/Vaporizer_VFX/Vaporizer_GunCylinder.prefab
+  uploadId: 483351

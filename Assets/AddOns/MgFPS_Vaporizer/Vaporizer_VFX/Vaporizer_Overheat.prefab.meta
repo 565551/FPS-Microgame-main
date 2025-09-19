@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0c90b37489725984290cfd9c59afc4ce
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 180512
+  packageName: Vaporizer - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Vaporizer/Vaporizer_VFX/Vaporizer_Overheat.prefab
+  uploadId: 483351

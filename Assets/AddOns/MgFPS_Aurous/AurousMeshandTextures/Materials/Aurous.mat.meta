@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c6fc44d18442fad4ab2e2ac91a79780d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196760
+  packageName: Aurous - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Aurous/AurousMeshandTextures/Materials/Aurous.mat
+  uploadId: 483155

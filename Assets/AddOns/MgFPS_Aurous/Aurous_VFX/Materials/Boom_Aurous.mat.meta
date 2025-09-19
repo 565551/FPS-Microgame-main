@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 90e4a0ad49fa15342a28ad3c02db26ae
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196760
+  packageName: Aurous - FPS Microgame Add-Ons
+  packageVersion: 2.0.0
+  assetPath: Assets/AddOns/MgFPS_Aurous/Aurous_VFX/Materials/Boom_Aurous.mat
+  uploadId: 483155
